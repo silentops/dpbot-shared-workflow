@@ -28,3 +28,4 @@ object id, which is easy to paste as the pin by mistake. Get the commit with `gi
 |---|---|
 | `v1.0.0` | Initial Node.js CI |
 | `v1.1.0` | Adds the optional `run-tests` input (default `true`) |
+| `v1.2.0` | Prints the Node.js and npm versions before installing (no input or behaviour change) |

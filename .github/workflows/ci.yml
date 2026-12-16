@@ -32,6 +32,12 @@ jobs:
         with:
           node-version: ${{ inputs.node-version }}
 
+      - name: Show tool versions
+        shell: bash
+        run: |
+          node --version
+          npm --version
+
       - name: Install dependencies (no lifecycle scripts)
         shell: bash
         run: |
