@@ -50,3 +50,13 @@ jobs:
         if: ${{ inputs.run-tests }}
         shell: bash
         run: npm test --if-present
+
+      - name: Job summary
+        if: ${{ always() }}
+        shell: bash
+        run: |
+          {
+            echo "### Shared CI"
+            echo "- Node.js: $(node --version)"
+            echo "- npm: $(npm --version)"
+          } >> "$GITHUB_STEP_SUMMARY"
