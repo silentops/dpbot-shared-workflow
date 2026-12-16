@@ -54,9 +54,12 @@ jobs:
       - name: Job summary
         if: ${{ always() }}
         shell: bash
+        env:
+          NODE_VERSION_INPUT: ${{ inputs.node-version }}
         run: |
           {
             echo "### Shared CI"
             echo "- Node.js: $(node --version)"
+            echo "- Requested Node.js: $NODE_VERSION_INPUT"
             echo "- npm: $(npm --version)"
           } >> "$GITHUB_STEP_SUMMARY"

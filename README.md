@@ -31,3 +31,4 @@ object id, which is easy to paste as the pin by mistake. Get the commit with `gi
 | `v1.2.0` | Prints the Node.js and npm versions before installing (no input or behaviour change) |
 | `v1.3.0` | Adds a 15 minute job timeout, so a hung step cannot hold a runner |
 | `v1.4.0` | Writes the Node.js and npm versions to the job summary |
+| `v1.5.0` | The job summary also shows the Node.js version the caller requested |
