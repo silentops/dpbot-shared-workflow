@@ -11,6 +11,11 @@ on:
         required: false
         type: string
         default: '22'
+      run-tests:
+        description: 'Run npm test'
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -35,5 +40,6 @@ jobs:
           fi
 
       - name: Test
+        if: ${{ inputs.run-tests }}
         shell: bash
         run: npm test --if-present
